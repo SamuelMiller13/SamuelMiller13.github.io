@@ -1,21 +1,18 @@
 ---
 title: "Microfluidic Device"
-excerpt: "This device is was made from PDMS in a clear VPP resin mold."
+excerpt: "This device was made from PDMS in a clear VPP resin mold."
 header:
-  image: ../assets/img/Pliers-Banner.png
-  teaser: ../assets/img/Pliers-Banner.png
-gallery:
-  - url: ../assets/img/Pliers-Banner.png
-    image_path: ../assets/img/Pliers-Angle.jpeg
-    alt: "placeholder image 1"
-  - url: ../assets/img/Pliers-Angle.jpeg
-    image_path: ../assets/img/Pliers-Overhead.jpeg
-    alt: "placeholder image 2"
-
-
+  teaser: "/assets/img/image1%20%284%29.jpeg"
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
+<figure style="display:block; max-width:760px; margin: 0 auto 1.5rem; text-align:center;">
+  <img src="{{ '/assets/img/image1%20%284%29.jpeg' | relative_url }}" alt="Cast PDMS microfluidic device with two inlets, a stepped divider and three outlets" style="display:block; width:100%; max-height:360px; object-fit:cover; object-position:center 50%; border-radius:6px;">
+  <figcaption style="font-size:0.85em; text-align:center;">Cast PDMS microfluidic device.</figcaption>
+</figure>
 
-# Enhanced Pinched Flow Fractionation (EPFF) Microfluidic Device
+**Enhanced Pinched Flow Fractionation (EPFF) Microfluidic Device**
 
 This project focuses on designing a resin-printed microfluidic device capable of continuously separating small particles by size using enhanced pinched flow fractionation (EPFF). The device incorporates a narrow pinching channel, an expanded separation region, a snake-like flow-resistance structure, and three collection outlets. The primary design objective was to improve particle separation while maintaining reliable flow distribution and minimizing particle collisions.
 
@@ -46,6 +43,13 @@ The narrow enhanced region was set to approximately 3.5 mm wide and 10 mm long, 
 
 Using a simplified hydraulic-resistance model, the design produced a predicted separation enhancement factor of approximately 1.71, representing a theoretical 71% increase in particle spacing compared with the baseline conventional PFF geometry. This is a theoretical estimate rather than an experimentally verified separation improvement.
 
+<figure style="display:block; max-width:760px; margin:1.5rem auto; text-align:center;">
+  <a href="{{ '/assets/img/Screenshot%202026-12-11%20161423.png' | relative_url }}">
+    <img src="{{ '/assets/img/Screenshot%202026-12-11%20161423.png' | relative_url }}" alt="Dimensioned CAD sketch of the enhanced pinched flow fractionation microfluidic device" style="display:block; width:100%; height:auto; border-radius:6px;" loading="lazy">
+  </a>
+  <figcaption style="font-size:0.85em; text-align:center;">CAD sketch of the microfluidic channel geometry. Click the image to view it at full size.</figcaption>
+</figure>
+
 ### Key Design Parameters
 
 | Parameter | Dimension |
@@ -62,25 +66,39 @@ Using a simplified hydraulic-resistance model, the design produced a predicted s
 
 The enhanced separation factor was estimated using the ratio of outlet hydraulic resistances and the relative widths of the separation channels. For a rectangular microchannel, hydraulic resistance can be approximated by:
 
-$$
-R \approx \frac{12\mu L}{wh^3(1-0.63h/w)}
-$$
+<div style="overflow-x:auto; margin:1.2rem 0; text-align:center;">
+  <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+    <mi>R</mi><mo>≈</mo>
+    <mfrac>
+      <mrow><mn>12</mn><mi>μ</mi><mi>L</mi></mrow>
+      <mrow><mi>w</mi><msup><mi>h</mi><mn>3</mn></msup><mo>(</mo><mn>1</mn><mo>−</mo><mn>0.63</mn><mfrac><mi>h</mi><mi>w</mi></mfrac><mo>)</mo></mrow>
+    </mfrac>
+  </math>
+</div>
 
-where $\mu$ is dynamic viscosity, $L$ is channel length, $w$ is channel width, and $h$ is channel depth. This relationship shows that increasing channel length or decreasing channel width increases resistance, allowing the snake-like geometry to influence downstream flow distribution.
+where *μ* is dynamic viscosity, *L* is channel length, *w* is channel width, and *h* is channel depth. This relationship shows that increasing channel length or decreasing channel width increases resistance, allowing the snake-like geometry to influence downstream flow distribution.
 
 The separation enhancement factor is defined as:
 
-$$
-SEF = \frac{\Delta y_{\text{enhanced}}}{\Delta y_{\text{conventional}}}
-$$
+<div style="overflow-x:auto; margin:1.2rem 0; text-align:center;">
+  <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+    <mi>SEF</mi><mo>=</mo>
+    <mfrac>
+      <mrow><mi>Δ</mi><msub><mi>y</mi><mtext>enhanced</mtext></msub></mrow>
+      <mrow><mi>Δ</mi><msub><mi>y</mi><mtext>conventional</mtext></msub></mrow>
+    </mfrac>
+  </math>
+</div>
 
-where $\Delta y$ represents the distance between the trajectories of differently sized particles at equivalent downstream measurement locations.
+where Δ*y* represents the distance between the trajectories of differently sized particles at equivalent downstream measurement locations.
 
 For the theoretical design:
 
-$$
-SEF = 1.71
-$$
+<div style="margin:1.2rem 0; text-align:center;">
+  <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+    <mi>SEF</mi><mo>=</mo><mn>1.71</mn>
+  </math>
+</div>
 
 This corresponds to a predicted 71% increase in particle spacing relative to conventional PFF under comparable flow conditions.
 
@@ -95,6 +113,28 @@ The following procedure outlines the major steps for manufacturing the device us
 5. **PDMS Casting:** Pour degassed PDMS over the printed mold, cure the elastomer, and carefully remove the resulting microfluidic structure.
 6. **Device Assembly:** Create inlet and outlet access holes, then bond the PDMS structure to a clean glass slide to seal the channels.
 7. **Testing:** Introduce buffer fluid to check for leakage and blockages, then introduce a particle suspension and observe whether the particles follow the intended separation paths.
+
+<!-- TODO: Add your resin-printed mold photograph here. -->
+
+<figure style="display:block; max-width:540px; margin:1.5rem auto; text-align:center;">
+  <img src="{{ '/assets/img/Plasma-Treating-Image%20%281%29.jpg' | relative_url }}" alt="Plasma treatment process for microfluidic device assembly" style="display:block; width:100%; height:auto; border-radius:6px;" loading="lazy">
+  <figcaption style="font-size:0.85em; text-align:center;">Plasma treatment prior to bonding the PDMS device to a glass slide.</figcaption>
+</figure>
+
+## Testing Setup
+
+<figure style="display:block; max-width:540px; margin:1.5rem auto; text-align:center;">
+  <img src="{{ '/assets/img/image0%20%2811%29.jpeg' | relative_url }}" alt="Microfluidic device connected to inlet and outlet tubing on the testing stage" style="display:block; width:100%; height:auto; border-radius:6px;" loading="lazy">
+  <figcaption style="font-size:0.85em; text-align:center;">Microfluidic device connected to inlet and outlet tubing during testing.</figcaption>
+</figure>
+
+### Device Demonstration
+
+<div style="position:relative; width:100%; max-width:760px; aspect-ratio:16/9; margin:1.5rem auto;">
+  <iframe src="https://www.youtube.com/embed/W5jk8wC_uck" title="Microfluidic device demonstration" style="position:absolute; inset:0; width:100%; height:100%; border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+
+[Watch the device demonstration on YouTube](https://youtu.be/W5jk8wC_uck).
 
 ## Discussion
 
