@@ -2,7 +2,7 @@
 title: "Microfluidic Device"
 excerpt: "This device was made from PDMS in a clear VPP resin mold."
 header:
-  teaser: "/assets/img/image1%20%284%29.jpeg"
+  teaser: "assets/img/image1 (4).jpeg"
 toc: true
 toc_label: "On this page"
 toc_sticky: true
