@@ -18,7 +18,7 @@ feature_row:
     alt: "Multi-Material Pliers"
     title: "Multi-Material Pliers"
     excerpt: "Built for precise gripping capabilities with a clean, responsive feel."
-  - image_path: ../assets/img/Screenshot 2026-12-17 152130.png
+  - image_path: ../assets/img/image1 (5).jpeg
     alt: "Ultrasound Prosthetic"
     title: "Ultrasound Prosthetic"
     excerpt: "A custom-fit, additively manufactured assistive device designed to help a nurse hold and position an ultrasound probe."
