@@ -2,7 +2,7 @@
 title: "Ultrasound Probe Prosthetic Glove"
 excerpt: "A custom-fit, additively manufactured assistive device designed to help a nurse hold and position an ultrasound probe."
 header:
-  teaser: "/assets/img/Prosthetic1.jpeg"
+  teaser: "assets/img/Screenshot 2026-12-17 152130.png"
 gallery:
   - url: "/assets/img/Prosthetic1.jpeg"
     image_path: "/assets/img/Prosthetic1.jpeg"
