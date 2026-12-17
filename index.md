@@ -3,7 +3,7 @@ title: "Mechanical Design & Fabrication"
 layout: splash
 header:
   overlay_color: "#C2D2ED"
-  overlay_filter: "rgba(194, 210, 237, 0.8)"
+  overlay_filter: "rgba(194, 210, 237, 0.6)"
   overlay_image: /assets/img/Screenshot 2026-12-17 152130.png
   actions:
     - label: "My Projects"
