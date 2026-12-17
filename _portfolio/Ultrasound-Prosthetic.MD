@@ -6,22 +6,22 @@ header:
 gallery:
   - url: "/assets/img/Prosthetic1.jpeg"
     image_path: "/assets/img/Prosthetic1.jpeg"
-    alt: "Prosthetic project photograph 1"
+    alt: "Final dual-motion prosthetic design, view 1"
   - url: "/assets/img/Prosthetic2.jpeg"
     image_path: "/assets/img/Prosthetic2.jpeg"
-    alt: "Prosthetic project photograph 2"
+    alt: "Final dual-motion prosthetic design, view 2"
   - url: "/assets/img/Prosthetic3.jpeg"
     image_path: "/assets/img/Prosthetic3.jpeg"
-    alt: "Prosthetic project photograph 3"
+    alt: "Final dual-motion prosthetic design, view 3"
   - url: "/assets/img/Prosthetic4.jpeg"
     image_path: "/assets/img/Prosthetic4.jpeg"
-    alt: "Prosthetic project photograph 4"
+    alt: "Final dual-motion prosthetic design, view 4"
   - url: "/assets/img/image0%20%2812%29.jpeg"
     image_path: "/assets/img/image0%20%2812%29.jpeg"
-    alt: "Penultimate prosthetic iteration during fitting on the needknower's hand, view 1"
+    alt: "Initial documented prosthetic prototype during fitting on the needknower's hand, view 1"
   - url: "/assets/img/image1%20%285%29.jpeg"
     image_path: "/assets/img/image1%20%285%29.jpeg"
-    alt: "Penultimate prosthetic iteration during fitting on the needknower's hand, view 2"
+    alt: "Initial documented prosthetic prototype during fitting on the needknower's hand, view 2"
 toc: true
 toc_label: "On this page"
 toc_sticky: true
@@ -29,9 +29,9 @@ toc_sticky: true
 
 <figure style="display:block; max-width:760px; margin:0 auto 1.5rem; text-align:center;">
   <a href="{{ '/assets/img/Prosthetic1.jpeg' | relative_url }}">
-    <img src="{{ '/assets/img/Prosthetic1.jpeg' | relative_url }}" alt="Ultrasound probe prosthetic project" style="display:block; width:100%; max-height:440px; object-fit:contain; border-radius:6px;">
+    <img src="{{ '/assets/img/Prosthetic1.jpeg' | relative_url }}" alt="Final dual-motion ultrasound probe prosthetic design" style="display:block; width:100%; max-height:440px; object-fit:contain; border-radius:6px;">
   </a>
-  <figcaption style="font-size:0.85em; text-align:center;">Ultrasound probe prosthetic glove project.</figcaption>
+  <figcaption style="font-size:0.85em; text-align:center;">Final prosthetic design with two rotational degrees of freedom.</figcaption>
 </figure>
 
 **Patient-specific design | Mechanical articulation | Polymer powder bed fusion**
@@ -47,7 +47,7 @@ The project was continued as an approved alternative to the skateboard truck gen
 - Securely support the ultrasound probe using a dedicated clasp rather than relying solely on the user's grip.
 - Conform to the user's residual hand while distributing contact over a comfortable area.
 - Allow the glove to be put on and removed without excessive force.
-- Provide controlled probe articulation, including a spring-return hinge and a proposed left-to-right swivel.
+- Provide controlled probe articulation, including a spring-return hinge and a left-to-right swivel.
 - Minimize unnecessary mass and bulk while retaining adequate stiffness at mechanical interfaces.
 - Produce geometry suitable for additive manufacturing and subsequent design revisions.
 
@@ -55,14 +55,7 @@ The project was continued as an approved alternative to the skateboard truck gen
 
 The device consists of a custom glove shell, a C-shaped probe clasp, and a hinged interface connecting the two. The glove geometry was developed from a scan of the user's hand, providing a starting surface for the lofted shell. This approach allows the prosthetic to follow the user's anatomy instead of requiring the user to adapt to a standardized component.
 
-The clasp is intended to retain the ultrasound probe while leaving its functional surfaces accessible. A torsion spring at the hinge was selected as the design approach for biasing the probe toward an upright position. A second rotational degree of freedom was identified as a future improvement so the probe could also be angled left and right when viewed from above.
-
-<figure style="display:block; max-width:760px; margin:1.5rem auto; text-align:center;">
-  <a href="{{ '/assets/img/Prosthetic2.jpeg' | relative_url }}">
-    <img src="{{ '/assets/img/Prosthetic2.jpeg' | relative_url }}" alt="Prosthetic glove project detail" style="display:block; width:100%; max-height:540px; object-fit:contain; border-radius:6px;" loading="lazy">
-  </a>
-  <figcaption style="font-size:0.85em; text-align:center;">Project documentation and design detail.</figcaption>
-</figure>
+The clasp is intended to retain the ultrasound probe while leaving its functional surfaces accessible. A torsion spring at the hinge was selected as the design approach for biasing the probe toward an upright position. The final design incorporates a second rotational degree of freedom so the probe can also be angled left and right when viewed from above. The hinge and swivel serve distinct positioning functions.
 
 ### Interactive Fusion Model
 
@@ -88,51 +81,68 @@ The design can be divided into regions that must retain their function and regio
 | Hand and probe motion envelopes | Keep clear | Avoid interference during donning, removal and articulation. |
 | Outer glove shell | Modify thickness and local geometry | Balance stiffness, weight and flexibility. |
 | Wrist-to-palm transition | Explore rounded kerf slots | Increase local compliance without weakening the entire shell. |
-| Swivel interface | Proposed articulation feature | Allow controlled lateral positioning of the probe. |
+| Swivel interface | Final design articulation feature | Allow controlled lateral positioning of the probe. |
 
 ## Design Iterations
 
-### Initial Fit and FDM Prototyping
+### Initial Prototype — Needknower Fit Testing
 
-Early iterations used the scanned hand geometry to create a conforming shell. Fused filament fabrication with PETG provided a practical way to evaluate the geometry before moving to a powder-printed prototype. The early design showed that matching the general shape of the hand was not sufficient by itself: the opening and the transition near the base of the palm also needed enough clearance and flexibility for the user to put on the glove.
+Early development used the scanned hand geometry to create a conforming shell. PETG FDM prototyping preceded the powder-printed glove, but photographs of that earlier PETG prototype are not available. The photographs below show the initial documented prototype during direct fitting on the needknower's hand.
 
-The CAD process therefore included adjustments to the shell offset and thickness. The design work considered an offset of approximately 1.5 mm from the scanned surface, a nominal shell thickness of approximately 1.5 mm, and a thicker wrist region of approximately 2 mm. These are iteration-stage dimensions rather than verified measurements of every region in the final printed part.
-
-### Powder-Printed Prototype and Fit Feedback
-
-A subsequent prototype was manufactured using selective laser sintering (SLS) with PA12 nylon. The physical fitting revealed that the glove remained too rigid and that the narrow transition near the base of the palm was still slightly tight. These observations provided a direct reason to continue revising the geometry rather than relying only on dimensional clearance in CAD.
-
-<figure style="display:block; max-width:760px; margin:1.5rem auto; text-align:center;">
-  <a href="{{ '/assets/img/Prosthetic3.jpeg' | relative_url }}">
-    <img src="{{ '/assets/img/Prosthetic3.jpeg' | relative_url }}" alt="Prosthetic project prototype documentation" style="display:block; width:100%; max-height:540px; object-fit:contain; border-radius:6px;" loading="lazy">
-  </a>
-  <figcaption style="font-size:0.85em; text-align:center;">Prosthetic project documentation.</figcaption>
-</figure>
-
-### Needknower Fit Testing — Penultimate Iteration
-
-The second-to-last iteration was tested directly on the needknower's hand. The photographs below document this fitting stage and show how the prototype interfaces with the user's hand. This evaluation helped inform the continued refinement of fit, clearance, and flexibility.
+The powder-printed prototype revealed that matching the general shape of the hand was not sufficient by itself. The shell remained too rigid, and the narrow transition near the base of the palm was slightly tight. The design work considered an offset of approximately 1.5 mm from the scanned surface, a nominal shell thickness of approximately 1.5 mm, and a thicker wrist region of approximately 2 mm. These are iteration-stage dimensions rather than verified measurements of every region in the final part.
 
 <div style="display:flex; flex-wrap:wrap; align-items:flex-start; gap:1rem; margin:1.5rem 0;">
   <figure style="display:block; flex:1 1 240px; min-width:0; margin:0; text-align:center;">
     <a href="{{ '/assets/img/image0%20%2812%29.jpeg' | relative_url }}">
-      <img src="{{ '/assets/img/image0%20%2812%29.jpeg' | relative_url }}" alt="Penultimate prosthetic iteration fitted on the needknower's hand, view 1" style="display:block; width:100%; height:auto; max-height:460px; object-fit:contain; border-radius:6px;" loading="lazy">
+      <img src="{{ '/assets/img/image0%20%2812%29.jpeg' | relative_url }}" alt="Initial documented prosthetic prototype fitted on the needknower's hand, view 1" style="display:block; width:100%; height:auto; max-height:460px; object-fit:contain; border-radius:6px;" loading="lazy">
     </a>
-    <figcaption style="font-size:0.85em; text-align:center;">Penultimate iteration during on-hand fit testing — view 1.</figcaption>
+    <figcaption style="font-size:0.85em; text-align:center;">Initial prototype during on-hand fit testing — view 1.</figcaption>
   </figure>
   <figure style="display:block; flex:1 1 240px; min-width:0; margin:0; text-align:center;">
     <a href="{{ '/assets/img/image1%20%285%29.jpeg' | relative_url }}">
-      <img src="{{ '/assets/img/image1%20%285%29.jpeg' | relative_url }}" alt="Penultimate prosthetic iteration fitted on the needknower's hand, view 2" style="display:block; width:100%; height:auto; max-height:460px; object-fit:contain; border-radius:6px;" loading="lazy">
+      <img src="{{ '/assets/img/image1%20%285%29.jpeg' | relative_url }}" alt="Initial documented prosthetic prototype fitted on the needknower's hand, view 2" style="display:block; width:100%; height:auto; max-height:460px; object-fit:contain; border-radius:6px;" loading="lazy">
     </a>
-    <figcaption style="font-size:0.85em; text-align:center;">Penultimate iteration during on-hand fit testing — view 2.</figcaption>
+    <figcaption style="font-size:0.85em; text-align:center;">Initial prototype during on-hand fit testing — view 2.</figcaption>
   </figure>
 </div>
 
-### Compliance and Additional Articulation
+### Final Design — Two Ranges of Motion
 
-The next design direction is to increase the available clearance around the base of the palm and introduce rounded lateral kerf slots near the wrist-to-palm transition. These slots are intended to let the sides of the shell flex outward locally during donning and removal, while leaving the probe mounting region comparatively rigid. Rounded slot ends, adequate material between slots, and smooth transitions are important to reduce local stress concentrations.
+Feedback from the fitting led to two priorities: improving the fit and flexibility of the glove and giving the needknower more control over the probe's orientation. The compliance revisions explored additional clearance around the palm and rounded lateral kerf slots near the wrist-to-palm transition. These features are intended to allow local outward flex during donning and removal while preserving stiffness at the probe mount; their effectiveness still requires fit verification.
 
-The user also requested the ability to rotate the probe from side to side. A proposed swivel between the existing hinge and the clasp would introduce this additional degree of freedom. The swivel must provide enough resistance to hold the selected orientation without making adjustment unnecessarily difficult. The revised compliance features and swivel still require verification in a physical prototype.
+The final design incorporates two rotational degrees of freedom:
+
+- **Hinge motion:** The torsion-spring hinge allows the probe to pivot relative to the glove, with the spring intended to bias it back toward its neutral position.
+- **Lateral swivel motion:** A second rotational joint allows the probe to turn left and right when viewed from above, expanding the available positioning options without requiring the entire glove to rotate.
+
+The four photographs below show different angles of the same final dual-motion design. They document the revised assembly and its two ranges of motion, rather than four separate prototype iterations. The photographs are not quantitative measurements of the angular range or spring-return performance.
+
+<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem; margin:1.5rem 0;">
+  <figure style="display:block; min-width:0; margin:0; text-align:center;">
+    <a href="{{ '/assets/img/Prosthetic1.jpeg' | relative_url }}">
+      <img src="{{ '/assets/img/Prosthetic1.jpeg' | relative_url }}" alt="Final dual-motion prosthetic design, view 1" style="display:block; width:100%; height:auto; max-height:460px; object-fit:contain; border-radius:6px;" loading="lazy">
+    </a>
+    <figcaption style="font-size:0.85em; text-align:center;">Final dual-motion design — view 1.</figcaption>
+  </figure>
+  <figure style="display:block; min-width:0; margin:0; text-align:center;">
+    <a href="{{ '/assets/img/Prosthetic2.jpeg' | relative_url }}">
+      <img src="{{ '/assets/img/Prosthetic2.jpeg' | relative_url }}" alt="Final dual-motion prosthetic design, view 2" style="display:block; width:100%; height:auto; max-height:460px; object-fit:contain; border-radius:6px;" loading="lazy">
+    </a>
+    <figcaption style="font-size:0.85em; text-align:center;">Final dual-motion design — view 2.</figcaption>
+  </figure>
+  <figure style="display:block; min-width:0; margin:0; text-align:center;">
+    <a href="{{ '/assets/img/Prosthetic3.jpeg' | relative_url }}">
+      <img src="{{ '/assets/img/Prosthetic3.jpeg' | relative_url }}" alt="Final dual-motion prosthetic design, view 3" style="display:block; width:100%; height:auto; max-height:460px; object-fit:contain; border-radius:6px;" loading="lazy">
+    </a>
+    <figcaption style="font-size:0.85em; text-align:center;">Final dual-motion design — view 3.</figcaption>
+  </figure>
+  <figure style="display:block; min-width:0; margin:0; text-align:center;">
+    <a href="{{ '/assets/img/Prosthetic4.jpeg' | relative_url }}">
+      <img src="{{ '/assets/img/Prosthetic4.jpeg' | relative_url }}" alt="Final dual-motion prosthetic design, view 4" style="display:block; width:100%; height:auto; max-height:460px; object-fit:contain; border-radius:6px;" loading="lazy">
+    </a>
+    <figcaption style="font-size:0.85em; text-align:center;">Final dual-motion design — view 4.</figcaption>
+  </figure>
+</div>
 
 ## Mechanical Design and Load Cases
 
@@ -149,7 +159,7 @@ The following values are preliminary engineering assumptions for a future bench-
 | Lateral reaction | 5 N (assumed) | Probe contact face, perpendicular to axis | Evaluates resistance to sideways loading and clasp movement. |
 | Cable pull | 3 N (assumed) | Probe cable attachment | Represents a possible external disturbance from cable handling. |
 | Hinge spring moment | 0.169 N·m (design target) | About the hinge axis | Corresponds to the previously considered minimum spring torque of 1.5 in·lbf. |
-| Swivel twisting moment | 0.10 N·m (assumed) | About proposed swivel axis | Provides an initial torsional load case for the proposed joint. |
+| Swivel twisting moment | 0.10 N·m (assumed) | About swivel axis | Provides an initial torsional load case for the final-design joint. |
 
 ### Preliminary Engineering Calculations
 
@@ -186,13 +196,6 @@ SLS uses a laser to consolidate selected regions of a polymer powder bed. The su
 
 ## Physical Prototype and Testing
 
-<figure style="display:block; max-width:760px; margin:1.5rem auto; text-align:center;">
-  <a href="{{ '/assets/img/Prosthetic4.jpeg' | relative_url }}">
-    <img src="{{ '/assets/img/Prosthetic4.jpeg' | relative_url }}" alt="Prosthetic project photograph" style="display:block; width:100%; max-height:540px; object-fit:contain; border-radius:6px;" loading="lazy">
-  </a>
-  <figcaption style="font-size:0.85em; text-align:center;">Additional prosthetic project documentation.</figcaption>
-</figure>
-
 The most important confirmed prototype feedback was that the glove was too rigid and slightly restrictive near the base of the palm. The additional request for lateral probe rotation also changed the design objectives. These findings are qualitative; quantitative retention, force, fatigue, and motion measurements have not yet been established.
 
 | Validation activity | Status | What to evaluate |
@@ -200,13 +203,13 @@ The most important confirmed prototype feedback was that the glove was too rigid
 | Physical glove fitting | Initial fit completed | Palm bottleneck and shell stiffness. |
 | Revised donning and removal | Proposed | Ease of use and local deformation of the kerf regions. |
 | Probe retention | Proposed bench test | Slippage, clasp release and fastener integrity using a suitable fixture. |
-| Spring-return motion | Proposed demonstration | Hinge travel, neutral return and interference. |
-| Lateral swivel motion | Proposed demonstration | Angular range, holding resistance and mechanical clearance. |
+| Spring-return motion | Design documented in photographs; dynamic test pending | Hinge travel, neutral return and interference. |
+| Lateral swivel motion | Design documented in photographs; dynamic test pending | Angular range, holding resistance and mechanical clearance. |
 | Repeated loading | Proposed bench test | Wear, loosening, fatigue and permanent deformation. |
 
 ### Motion Demonstrations
 
-The two motion demonstrations from the original skateboard assignment can be adapted to this device as a hinge-return demonstration and a lateral-swivel demonstration. Both should show the complete motion range and any interference between adjacent components. These demonstrations are planned documentation rather than evidence of completed tests.
+The final-design photographs above document the two articulation mechanisms as still images. If animated demonstrations are required, separate hinge-return and lateral-swivel GIFs can be added to show continuous movement and clearance through the full travel. The still photographs do not establish measured travel angles or dynamic performance.
 
 <!-- When the hinge-return GIF is available, replace the filename below with its actual path and uncomment the line. -->
 <!-- ![Spring-return hinge demonstration]({{ '/assets/img/Prosthetic-Hinge.gif' | relative_url }}) -->
@@ -216,7 +219,7 @@ The two motion demonstrations from the original skateboard assignment can be ada
 
 ## Project Gallery
 
-{% include gallery caption="Prosthetic glove design and prototype documentation. Select an image to view it at full resolution." %}
+{% include gallery caption="Final dual-motion design (four views) and initial on-hand prototype fitting (two views). Select an image to view it at full resolution." %}
 
 ## Discussion
 
@@ -250,13 +253,11 @@ For a personalized assistive device, mass minimization cannot be the only object
 
 ## Conclusion and Next Steps
 
-The prosthetic project demonstrates the relationship between personalized CAD geometry, additive manufacturing, and iterative physical feedback. The initial powder-printed prototype revealed two areas for continued development: the restrictive palm transition and insufficient shell flexibility. Additional lateral articulation was also identified as a user requirement.
+The prosthetic project demonstrates the relationship between personalized CAD geometry, additive manufacturing, and iterative physical feedback. The initial powder-printed prototype revealed two areas for continued development: the restrictive palm transition and insufficient shell flexibility. Additional lateral articulation was identified as a user requirement and incorporated into the final two-degree-of-freedom design.
 
-The next steps are to evaluate the revised glove opening and kerf geometry, develop and test the swivel, measure realistic mechanical loads, and document the hinge and swivel demonstrations. Clinical use would require additional appropriate review and validation, including retention, durability, skin-contact compatibility, and cleaning or disinfection. The prototypes documented here are engineering development and fit-evaluation devices, not clinically validated equipment.
+The next steps are to evaluate the revised glove opening and kerf geometry, test the final swivel and spring-return hinge, measure realistic mechanical loads, and document the continuous motion of both joints. Clinical use would require additional appropriate review and validation, including retention, durability, skin-contact compatibility, and cleaning or disinfection. The prototypes documented here are engineering development and fit-evaluation devices, not clinically validated equipment.
 
 ## References
 
 1. [Autodesk — General Motors: Generative Design in Automotive Manufacturing](https://www.autodesk.com/customer-stories/general-motors-generative-design).
 2. [Autodesk — GM and Autodesk Generative Design Proof of Concept](https://adsknews.autodesk.com/en/news/gm-autodesk-using-generative-design-vehicles-future/).
-
-<!-- Before publishing: confirm photo order and captions, iteration dimensions and material labels; add a separate assembly rendering if needed, measured loads and actual simulation results if available, and the two motion GIFs. Review the adapted discussion and edit it to reflect your own experience. -->
